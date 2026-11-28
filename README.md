@@ -3,9 +3,9 @@
 A 3D puzzle-platformer made in Unity. You play a small robot trapped in a failing, tunnel-shaped facility. Your power is changing which way is "down": walls and ceilings become floors, and every level is a puzzle about picking the right surface at the right time.
 
 **Author:** Nathaniel Adiong
-**Engine:** Unity (Universal Render Pipeline), C#
+**Engine:** Unity 6.3 LTS (6000.3.9f1), Universal Render Pipeline, C#
 **Platform:** PC (Windows / macOS), keyboard and mouse
-**Playtime:** about 10 minutes or more for a full run (par times add up to roughly 8 minutes)
+**Playtime:** about 10 minutes or more for a full run (the level par times add up to roughly 10 minutes)
 
 ## Features
 
@@ -47,10 +47,14 @@ See the Player Manual for the full guide.
 
 ## Running the Project
 
-1. Open the project folder in Unity (the project uses URP and the Input System package; both come from the Unity Registry).
-2. Open **Assets/Scenes/MainMenu/MainMenu.unity**. The five level scenes, the UI prefabs and the materials are already in the project, so nothing needs to be generated or set up by hand.
-3. Make sure Build Settings lists the scenes in this order: MainMenu, Level01, Level02, Level03, Level04, Level05, Ending.
-4. Press Play, or build a standalone player from File > Build Settings.
+**Unity version:** Unity 6.3 LTS (6000.3.9f1). The project uses the Universal Render Pipeline and the Input System package, both from the Unity Registry.
+
+1. Clone the repository (or download it as a ZIP and unzip it).
+2. In Unity Hub, choose **Add > Add project from disk**, select the project folder and open it with Unity 6.3 LTS. The first open takes a few minutes while Unity imports the assets.
+3. Open **Assets/Scenes/MainMenu/MainMenu.unity**. The five level scenes, the UI prefabs and the materials are already in the project, so nothing needs to be generated or set up by hand.
+4. Press **Play**.
+
+To make a standalone build, open File > Build Settings and make sure the scenes are listed in this order: MainMenu, Level01, Level02, Level03, Level04, Level05, Ending.
 
 ## Project Structure
 
@@ -62,7 +66,7 @@ Assets/
   Prefabs/         Player, Hazards, Platforms, Doors, Triggers, Checkpoints, Collectibles
   ScriptableObjects/  Level and hazard tuning data
   Art/             Materials, Textures
-  Resources/       UI prefabs, Models, Audio, Animations, Skybox
+  Resources/       UI prefabs, Models, Textures, Audio, Animations, Skybox
   Docs/            Technical Design Document and Player Manual (PDF)
 ```
 
