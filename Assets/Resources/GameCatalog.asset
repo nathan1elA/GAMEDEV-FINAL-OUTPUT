@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 94df71173a2ba43acbee3f9523e08d63, type: 3}
+  m_Name: GameCatalog
+  m_EditorClassIdentifier: Assembly-CSharp::GravityShift.GameCatalog
+  materials:
+  - {fileID: 2100000, guid: f50b7e9271f35434087ba38f4dff0682, type: 2}
+  - {fileID: 2100000, guid: 12f05759729c9411c83eec887f45f5ea, type: 2}
+  - {fileID: 2100000, guid: a6abae83769cd46a7ac616d42c1c7d99, type: 2}
+  - {fileID: 2100000, guid: 4ce93401a85574eec864fcc8376769ae, type: 2}
+  - {fileID: 2100000, guid: 98a541a2c9ce84ef48fcb960080272b7, type: 2}
+  - {fileID: 2100000, guid: 02f6c20a5693b46c2b231f9bbcc8a3db, type: 2}
+  - {fileID: 2100000, guid: 3912d41a5ef454df1aa9cb62eb864011, type: 2}
+  - {fileID: 2100000, guid: a503a04885f3b4a65a5ce83be93af40c, type: 2}
+  - {fileID: 2100000, guid: e04eceebd11f64736a4143b5069c9f87, type: 2}
+  - {fileID: 2100000, guid: dc97d74e952ec4499b4589733cd0ab45, type: 2}
+  - {fileID: 2100000, guid: 7c259c69406054eac97801f2eed6d057, type: 2}
+  particleMaterial: {fileID: 2100000, guid: 60cabb36598d34fc8bafefe3a23e30a6, type: 2}
+  hazards:
+  - {fileID: 11400000, guid: ac629723d77af4ee3984f226d74df6e3, type: 2}
+  - {fileID: 11400000, guid: f08d26f39538e438184bfde17f9a18a8, type: 2}
+  - {fileID: 11400000, guid: 0788c6de9e46b4191b29223698548cfa, type: 2}
+  levels:
+  - {fileID: 11400000, guid: 83e24f9dbdb044e2e96250319197d4c2, type: 2}
+  - {fileID: 11400000, guid: 7c2c3fc9679b64057a304184340fc8cc, type: 2}
+  - {fileID: 11400000, guid: 4e2ded6c39aaa417f9a4619d5c13528a, type: 2}
+  - {fileID: 11400000, guid: 30db25a75340f4f90aea9690f62831ba, type: 2}
+  - {fileID: 11400000, guid: c7b0a11f18d0e4c2ca60c0bd1900d578, type: 2}
+  player: {fileID: 1634515184943490260, guid: c4d76cff932ef46829f9da15d3400f69, type: 3}
+  gravityCell: {fileID: 8812724349793870063, guid: a39e98bcde94f49c1922b1ecce134e09, type: 3}
+  checkpoint: {fileID: 5536041994149559388, guid: 078157cb9feb746af9ed1c725b5e1caa, type: 3}
+  door: {fileID: 5524792821035541735, guid: d22a3c137ad89455caeb226ee0512336, type: 3}
+  button: {fileID: 528002382434390440, guid: 419d96acc82394437aa0f34e52564b58, type: 3}
+  movingPlatform: {fileID: 8768208457694713665, guid: 7ffc8523282974f4d8f0edebf5bbe975, type: 3}
+  laser: {fileID: 7217070640896886250, guid: c38b1a02e79e145a3a219a793b7e80bb, type: 3}
+  electricSurface: {fileID: 8474078289979692188, guid: 1ff72df1903784f3aa75930ddcca196a, type: 3}
+  barrier: {fileID: 3609038082490831440, guid: f6a30e7bfed4145cd89fe491dcafde94, type: 3}
+  pressurePlate: {fileID: 3017788206525500402, guid: e21fe5ec9912749b48667a6ccfad00ba, type: 3}
+  crusher: {fileID: 682576223424529542, guid: ba4871dffd3e347b9a6869ea4e17458e, type: 3}
+  gravityCore: {fileID: 2716973890118279350, guid: 87ee729c09e2b4cecb14166d95987282, type: 3}
+  sentry: {fileID: 813429975980923854, guid: 41527144163124bd69f6ae124f1e3586, type: 3}
+  exitZone: {fileID: 344682002623437498, guid: f625a2dbe63cb4c7da011a94778dcd7b, type: 3}
+  hintZone: {fileID: 8237876275251080492, guid: 7480da015a2c74ab79c6649a9e98290f, type: 3}
