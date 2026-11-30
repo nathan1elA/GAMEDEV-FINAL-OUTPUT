@@ -2,7 +2,7 @@ using UnityEngine;
 
 namespace GravityShift
 {
-    // tags and layers used by the game. Registered by ProjectTagSetup (Gravity Shift > Register Tags and Layers)
+    
     public static class GameTags
     {
         public const string Player = "Player";           // built-in Unity tag
@@ -25,7 +25,7 @@ namespace GravityShift
             if (!string.IsNullOrEmpty(tag))
             {
                 try { go.tag = tag; }
-                catch (UnityException) { /* tag not registered yet: harmless, the editor script registers it */ }
+                catch (UnityException) {  }
             }
             if (!string.IsNullOrEmpty(layer))
             {
