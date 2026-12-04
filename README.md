@@ -5,7 +5,7 @@ A 3D puzzle-platformer made in Unity. You play a small robot trapped in a failin
 **Author:** Nathaniel Adiong
 **Engine:** Unity 6.3 LTS (6000.3.9f1), Universal Render Pipeline, C#
 **Platform:** PC (Windows / macOS), keyboard and mouse
-**Playtime:** about 10 minutes or more for a full run (the level par times add up to roughly 10 minutes)
+**Playtime:** about 10 minutes or more for a full run 
 
 ## Features
 
